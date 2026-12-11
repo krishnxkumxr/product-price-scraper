@@ -24,7 +24,7 @@ Python 3.10+, Requests, BeautifulSoup 4, pandas, regular expressions, CSV, JSON,
 2. Clone the repository and open its folder in a terminal:
 
    ```bash
-   git clone https://github.com/YOUR-USERNAME/product-price-scraper.git
+   git clone https://github.com/krishnxkumxr/product-price-scraper.git
    cd product-price-scraper
    ```
 
@@ -100,9 +100,9 @@ product-price-scraper/
 │   └── scraper.py        # Requests, pagination, and error handling
 ├── output/
 │   ├── .gitkeep
-│   ├── products.csv      # Generated locally
-│   ├── products.json     # Generated locally
-│   └── products.db       # Generated locally
+│   ├── products.csv      # Sample scrape data
+│   ├── products.json     # Sample scrape data
+│   └── products.db       # Sample scrape data
 ├── config.py
 ├── main.py
 ├── requirements.txt
@@ -136,18 +136,14 @@ Open the cloned `product-price-scraper` folder in VS Code. Open **Terminal → N
 
 ## GitHub upload
 
-Create an empty GitHub repository named `product-price-scraper`, then run these commands from this folder (replace the URL with your own repository URL):
+This project is published at [github.com/krishnxkumxr/product-price-scraper](https://github.com/krishnxkumxr/product-price-scraper). Clone it to get a local copy:
 
 ```bash
-git init
-git add .
-git commit -m "Build Books to Scrape product scraper"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/product-price-scraper.git
-git push -u origin main
+git clone https://github.com/krishnxkumxr/product-price-scraper.git
+cd product-price-scraper
 ```
 
-The generated CSV, JSON, and database are included as requested sample outputs. If you rerun the scraper, review the refreshed files before committing the changes.
+To publish changes from a clone, run `git add .`, `git commit -m "Describe your changes"`, and `git push`. The checked-in CSV, JSON, and SQLite files are real sample outputs from the scrape.
 
 ## Internship interview talking points
 
